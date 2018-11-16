@@ -14,3 +14,7 @@ As Victor says:
 
 > Why do you want this future? Why would this be a good thing?
 
+> This is what it means to do knowledge work nowadays. This is what it means to be a thinker. 
+> It means sitting and working with symbols on a tiny rectangle... 
+> This style of knowledge work, this lifestyle is inhumane.
+
