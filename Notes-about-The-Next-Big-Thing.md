@@ -1,0 +1,1 @@
+Notes about The Next Big Thing
