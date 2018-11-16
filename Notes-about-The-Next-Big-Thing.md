@@ -28,3 +28,19 @@ Victor is the latest of a rich intellectual lineage working to “augment human 
 
 Today Bret is showing us a better way forward. A more humane computer. And that computer is not a device. It’s a normal-seeming room.
 
+That’s what Dynamicland is trying to show us: we do live in that atomized, handheld world. We charge up and carry around our personal computing devices for our eyes only. New technology is eagerly anticipated as something to wait in line at the Apple Store for, to be purchased and coveted, not invested in and shared as a public utility. 
+
+At Dynamicland computing is social like cooking is social. It’s also physical like cooking is physical. You’re not seated in front of a single-person screen, but walking around an open space, using a range of tools. It’s incredibly natural to walk up to someone “cooking” up some code, offering to lend a hand, divvying up tasks, and improvising on the fly. 
+
+Much of what you get “for free” at Dynamicland comes from the fact that it’s embedded in a very powerful computation engine: reality. The world is naturally built for multiple people. The world also has many contrivances for inputting data: buttons, pages, layouts, and drag-and-drop. At Dynamicland, there’s no need to code any of that. We can outsource that computation to its original source and merely capture it via cameras on the ceiling.
+
+Copy-and-paste is literally making a photocopy and literally pasting something with glue or tape where you want it. Drag-and-drop is, well, physically moving objects around. The user interface phrases “direct manipulation” and “what you see is what you get” (WYSIWYG) have quite literal meanings at Dynamicland.
+
+It’s understandability, customizability, and mashup-ability by default -- a stark contrast to the slick, polished, and discrete apps on our home screens. Instead of apps, people build “kits”, aggregations of various pages that augment each other.
+
+This kind of fluid, flexible media could entirely reshape children’s relationship with technology. Instead playing Flappy Bird, Minecraft or Fortnite, imagine kids co-creating a hybrid digital and physical game together.
+
+It’s also not difficult to imagine a future Dyanmicland-inspired living room where a family could invent a new game like Laser Socks in a couple hours and play it that same night!
+
+Isn’t it a bit sad that in this beautifully public space, everyone is off in their own world, doing their own thing? There’s no talking. There’s no collaboration.
+
